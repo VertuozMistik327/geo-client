@@ -1,0 +1,40 @@
+{
+    "name": "Geo Client",
+    "dockerComposeFile": "docker-compose.yml",
+    "service": "geo-client",
+    "workspaceFolder": "/workspace",
+    "shutdownAction": "stopCompose",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance",
+                "visualstudioexptteam.vscodeintellicode",
+                "gruntfuggly.todo-tree",
+                "ms-python.autopep8"
+            ],
+            "settings": {
+                "python.defaultInterpreterPath": "/usr/local/bin/python",
+                "python.linting.enabled": true,
+                "python.linting.pylintEnabled": true,
+                "python.formatting.provider": "autopep8",
+                "python.testing.pytestEnabled": true,
+                "editor.rulers": [
+                    88
+                ],
+                "editor.formatOnSave": true
+            }
+        }
+    },
+    "forwardPorts": [
+        50051
+    ],
+    "remoteUser": "vscode",
+    "mounts": [
+        "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind"
+    ],
+    "postStartCommand": "python3 -m grpc_tools.protoc -I. --python_out=. --grpc_python_out=. ./proto/geo.proto",
+    "containerEnv": {
+        "DISPLAY": "${localEnv:DISPLAY}"
+    }
+}

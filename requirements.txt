@@ -1,0 +1,5 @@
+grpcio~=1.71.0
+grpcio-tools~=1.71.0
+sv-ttk~=2.6.0
+tkintermapview~=1.29
+pyperclip~=1.8.2
