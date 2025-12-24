@@ -52,8 +52,7 @@ class GeoApp:
         sv_ttk.set_theme('dark')
 
     def _setup_widgets(self):
-        for col in range(5):
-            self.root.grid_columnconfigure(col, weight=1)
+        self.root.grid_columnconfigure(3, weight=1)
         self.root.grid_rowconfigure(2, weight=1)
 
         # Create UI components
