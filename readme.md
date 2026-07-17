@@ -1,5 +1,10 @@
 # Geo Client
 
+> ### ⚠️ Migrated to Codeberg
+>
+> This project has [migrated to Codeberg](https://codeberg.org/VertuozMistik327/geo-clientzz).
+
+
 The Geo Client application is a sample GUI application developed for educational purposes to demonstrate
 how to retrieve and visualize data from Geo Service via gRPC.
 
